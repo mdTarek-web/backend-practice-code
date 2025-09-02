@@ -1,0 +1,20 @@
+{
+  "name": "lesson8",
+  "version": "1.0.0",
+  "description": "this is npm testing roject",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "npm",
+    "node.js",
+    "nodemon"
+  ],
+  "author": "Md Tarek Rahman",
+  "license": "ISC",
+  "dependencies": {
+    "movie-parse": "^1.0.7",
+    "random-fruits-name": "^1.10.1"
+  }
+}

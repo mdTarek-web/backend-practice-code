@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "name": "lesson9",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "keywords": [
+    "nodemon"
+  ],
+  "author": "Md Tarek Rahman",
+  "license": "ISC",
+  "description": ""
+}
